@@ -6,7 +6,7 @@ build-backend = "hatchling.build"
 name = "pookx"
 dynamic = ["version"]
 description = "HTTP traffic mocking and expectations made easy"
-readme = "README.rst"
+readme = "README.md"
 license = "MIT"
 authors = [
     { name = "Tomas Aparicio", email = "tomas@aparicio.me" },

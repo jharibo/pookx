@@ -15,8 +15,6 @@ Contents
    history
 
 
-.. include:: ../README.rst
-
 
 Indices and tables
 ------------------
