@@ -1,6 +1,8 @@
 # pookx [![PyPI](https://img.shields.io/pypi/v/pookx.svg?maxAge=2592000?style=flat-square)](https://pypi.org/project/pookx/) [![Documentation Status](https://readthedocs.org/projects/pook/badge/?version=latest)](https://pook.readthedocs.io/en/latest/?badge=latest) [![Stability](https://img.shields.io/pypi/status/pookx.svg)](https://pypi.org/project/pookx/) [![Python Versions](https://img.shields.io/pypi/pyversions/pookx.svg)](https://pypi.org/project/pookx/)
 
-**pookx is archived. Development of pook is continuing at [h2non/pook](https://github.com/h2non/pook), and every pookx fix is in [pook 2.2.0](https://github.com/h2non/pook/releases/tag/v2.2.0).**
+**pookx is archived and won't receive further updates. Development of pook is continuing at [h2non/pook](https://github.com/h2non/pook), and every pookx fix is in [pook 2.2.0](https://github.com/h2non/pook/releases/tag/v2.2.0).**
+
+**To switch, uninstall pookx first, since both packages install the `pook` module: `pip uninstall pookx && pip install pook`. Your `import pook` code stays the same.**
 
 **pookx is a maintained fork of** [pook](https://github.com/h2non/pook) **by** [h2non](https://github.com/h2non) **and contributors.**
 ~~Upstream development has been quiet, so this fork exists to keep shipping
