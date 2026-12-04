@@ -1,6 +1,18 @@
 History
 =======
 
+v2.2.3 / 2026-12-04
+-------------------------
+
+Final release of **pookx**. Development of pook is continuing at `h2non/pook <https://github.com/h2non/pook>`_, and every pookx fix is in `pook 2.2.0 <https://github.com/h2non/pook/releases/tag/v2.2.0>`_. To switch, run ``pip uninstall pookx && pip install pook``; ``import pook`` stays the same.
+
+What's Changed
+^^^^^^^^^^^^^^
+
+  * Support Python 3.15
+
+**Full Changelog**: https://github.com/jharibo/pookx/compare/v2.2.2...v2.2.3
+
 v2.2.2 / 2026-10-21
 -------------------------
 
